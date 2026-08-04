@@ -18,6 +18,12 @@ from .classify import classify
 from .extract import extract
 from .explore import explore
 
+# Semantic consolidation for explore() output, re-exported from the shared
+# cat-stack engine so the discovery workflow (explore -> collapse_themes) is
+# complete without a second import. Its prompts are self-contained (not
+# domain-keyed), so no social-media wrapping is needed.
+from catstack import collapse_themes
+
 # =============================================================================
 # Provider utilities — re-exported from catstack for convenience
 # =============================================================================
@@ -50,6 +56,7 @@ __all__ = [
     # Main entry points
     "extract",
     "explore",
+    "collapse_themes",
     "classify",
     # Category analysis
     "has_other_category",

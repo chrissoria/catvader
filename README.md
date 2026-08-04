@@ -38,6 +38,7 @@ Social media context (platform, author handle, hashtags, engagement metrics) can
   - [classify()](#classify) - Unified function for text, image, and PDF (auto-detects input type)
   - [extract()](#extract) - Unified function for category extraction
   - [explore()](#explore) - Raw category extraction for saturation analysis
+  - [collapse_themes()](#collapse_themes) - Consolidate an explore() inventory into a deduplicated taxonomy
   - [image_features()](#image_features)
 - [Deprecated Functions](#deprecated-functions)
 - [Contributing & Support](#contributing--support)
@@ -434,6 +435,23 @@ counts = Counter(raw_categories)
 for category, freq in counts.most_common(15):
     print(f"{freq:3d}x  {category}")
 ```
+
+---
+
+### `collapse_themes()`
+
+Consolidate the raw label inventory from `explore()` into a smaller, deduplicated taxonomy (re-exported from the shared cat-stack engine). Deterministic pre-cleaning — Jaro-Winkler dedup, embedding merge — runs before any LLM judgment; quality-controlled LLM merge passes follow, with an optional count-guided reduction to the `top_n` most common categories. This is the same consolidation `extract()` runs internally since cat-stack 2.5.0.
+
+```python
+themes = cat.collapse_themes(
+    input_data=raw_categories,   # the explore() output, duplicates intact
+    api_key=api_key,
+    description="TikTok comments on a viral video",
+    top_n=12,
+)
+```
+
+See the [cat-stack README](https://github.com/chrissoria/cat-stack#collapse_themes) for the full parameter table (`passes`, `aggressive`, `prune`, per-step model assignment, ...).
 
 ---
 
