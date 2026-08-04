@@ -106,6 +106,10 @@ Get an API key from your preferred provider:
 - **Mistral**: [console.mistral.ai](https://console.mistral.ai)
 - **Perplexity**: [perplexity.ai/settings/api](https://www.perplexity.ai/settings/api)
 
+### Or use a subscription instead (no API key)
+
+Every function accepts `model_source="claude-agent"` (Claude subscription via the Agent SDK; `pip install "cat-vader[agent]"`) or `model_source="codex-agent"` (ChatGPT subscription; `pip install "cat-vader[codex-agent]"`) — leave `api_key` unset. `model_source="claude-code"` (the Claude Code CLI, if installed) needs no extra at all.
+
 ## Supported Models
 
 - **OpenAI**: GPT-4o, GPT-4, GPT-5, etc.

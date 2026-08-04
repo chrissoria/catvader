@@ -15,6 +15,10 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   `collapse_themes()`) without a second import. Its prompts are
   self-contained rather than domain-keyed, so no social-media wrapping
   applies.
+- **`[agent]` and `[codex-agent]` extras** — install the Claude- and
+  ChatGPT-subscription backends (`pip install "cat-vader[agent]"`), mirroring
+  cat-stack's extras of the same names. The wrappers already accepted
+  `api_key=None`, so the backends work with no code change.
 
 ### Changed
 - The `cat-stack` dependency floor is raised from `>=1.6.3` to `>=2.5.0`,
