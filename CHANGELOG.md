@@ -39,6 +39,13 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.14.1] - 2026-12-16
+
+### Changed
+- Fixed the Documentation, Issues and Source links, which pointed to a repository
+  that does not exist.
+- Package description updated; the homepage is now catllm.com.
+
 ---
 
 ## [1.13.3] - 2026-05-16
