@@ -4,7 +4,7 @@
   <img src="https://raw.githubusercontent.com/chrissoria/catvader/main/logo.png" alt="CatVader logo" width="180"/>
 </p>
 
-CatVader: An AI Pipeline for Classifying and Exploring Social Media Data
+CatVader is a Python package that classifies and explores social media posts and comments with large language models (LLMs). Part of the [CatLLM](https://catllm.com) ecosystem.
 
 [![PyPI - Version](https://img.shields.io/pypi/v/cat-vader.svg)](https://pypi.org/project/cat-vader)
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/cat-vader.svg)](https://pypi.org/project/cat-vader)
@@ -512,8 +512,8 @@ The following functions were removed in v1.13.0. Use the unified API instead:
 
 Contributions are welcome!
 
-- **Report bugs or request features**: [Open a GitHub Issue](https://github.com/chrissoria/cat-vader/issues)
-- **Ask questions or get help**: [GitHub Discussions](https://github.com/chrissoria/cat-vader/discussions)
+- **Report bugs or request features**: [Open a GitHub Issue](https://github.com/chrissoria/catvader/issues)
+- **Ask questions or get help**: [GitHub Discussions](https://github.com/chrissoria/catvader/discussions)
 - **Research collaboration**: Email [ChrisSoria@Berkeley.edu](mailto:ChrisSoria@Berkeley.edu)
 
 ## License

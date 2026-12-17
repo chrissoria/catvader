@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "cat-vader"
 dynamic = ["version"]
-description = 'A tool for classifying and analyzing social media data using LLMs and vision models'
+description = "Classify social media posts and comments with LLMs, using platform, author, and engagement context"
 readme = "README.md"
 requires-python = ">=3.8"
 license = "GPL-3.0-or-later"
@@ -39,9 +39,10 @@ agent = ["cat-stack[agent]"]
 codex-agent = ["cat-stack[codex-agent]"]
 
 [project.urls]
-Documentation = "https://github.com/chrissoria/cat-vader#readme"
-Issues = "https://github.com/chrissoria/cat-vader/issues"
-Source = "https://github.com/chrissoria/cat-vader"
+Homepage = "https://catllm.com"
+Documentation = "https://github.com/chrissoria/catvader#readme"
+Issues = "https://github.com/chrissoria/catvader/issues"
+Source = "https://github.com/chrissoria/catvader"
 
 [tool.hatch.version]
 path = "src/catvader/__about__.py"
